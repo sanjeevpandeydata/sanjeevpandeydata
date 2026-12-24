@@ -78,6 +78,30 @@ Change-data-capture platform on Databricks: streams database changes into a Delt
 
 `PySpark` `Delta Lake` `CDC` `SCD Type 2` `Reconciliation`
 
+### [Data Quality & Observability Framework](https://github.com/sanjeevpandeydata/data-quality-observability)
+
+Config-driven data quality for Databricks: 12 rules across 9 rule types, versioned data contracts, quality gates that block bad data before Silver, and a scorecard for every run.
+
+*BLOCKING failures stop promotion, WARNINGs are recorded and quarantined with reasons; syntax-checked on synthetic data with deliberately injected faults, no result claimed until run on Databricks.*
+
+`PySpark` `Delta Lake` `Data Contracts` `Quality Gates` `Observability`
+
+### [Metadata-Driven Ingestion Framework](https://github.com/sanjeevpandeydata/metadata-driven-ingestion)
+
+One config-driven ingestion engine for every source: onboarding a source is a JSON entry, not new code — with schema-drift policy, watermarks, idempotent merge, and a full audit log.
+
+*Schema drift accepted or blocked by policy per source, failures isolated so one source never stops the rest; syntax-checked on synthetic data, no result claimed until run on Databricks.*
+
+`PySpark` `Delta Lake` `Config-Driven` `Watermarks` `Schema Drift`
+
+### [Databricks FinOps & Performance Governance](https://github.com/sanjeevpandeydata/databricks-finops-governance)
+
+Cost and performance governance for a whole Databricks workspace: daily cost attribution per team and job, budget alerts, root-cause diagnostics for slow jobs, and config-driven waste detection with cluster policies as code.
+
+*Skew, shuffle, spill, and GC pressure mapped to named findings with evidence; savings stated as estimates to verify, never as measured results. Syntax-checked on synthetic data, no result claimed until run on Databricks.*
+
+`Databricks` `FinOps` `Cost Attribution` `Performance Diagnostics` `Cluster Policies`
+
 ---
 
 ## Tech Stack
